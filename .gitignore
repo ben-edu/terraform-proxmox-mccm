@@ -1,0 +1,28 @@
+# Terraform local data and potentially sensitive files
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+*.auto.tfvars
+!*.tfvars.example
+*.tfbackend
+crash.log
+crash.*.log
+
+# Credentials and private configuration
+.env
+.env.*
+**/.env
+**/.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+private/
+
+# Temporary files
+*.log
+*.tmp
+*.bak
